@@ -82,3 +82,33 @@
 .animate-leaf {
   animation: leaf-float 6s ease-in-out infinite;
 }
+
+/* Voice Input Animations */
+@keyframes voice-pulse {
+  0%, 100% { 
+    box-shadow: 0 0 0 0 hsla(var(--primary), 0.4);
+  }
+  50% { 
+    box-shadow: 0 0 0 8px hsla(var(--primary), 0);
+  }
+}
+
+@keyframes voice-glow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1);
+  }
+}
+
+.voice-listening {
+  animation: voice-pulse 1.5s ease-in-out infinite;
+}
+
+.voice-mic-glow {
+  animation: voice-glow 1s ease-in-out infinite;
+}
+
